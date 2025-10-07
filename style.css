@@ -1,0 +1,73 @@
+* {
+    box-sizing: border-box;
+}
+body{
+    background-color: white;
+    width: 80%;
+    max-width: 800px;
+    margin: auto;
+    border: 1px solid black;
+    padding: 5px;
+}
+ 
+img {
+    width: 100%;
+    border: 1px solid black;
+    padding:3px;
+}
+ 
+h1 {
+    margin-top: 2px;
+    margin-bottom: 2px;
+    border: 1px solid black;
+    font-size: 20px;
+    color:black;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 5px;
+   
+}
+ 
+#tarolo {
+    background-color: azure;
+    border: 1px solid black;
+    padding: 3px;
+}
+  
+h2 {
+    font-size: 15px;
+}
+ 
+.nagykep {
+   width: 100%;
+   border: 1px solid black;
+}
+ 
+.galeria {
+    padding: 5px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+    border: 1px solid black;
+}
+#navigacio{
+    color: aliceblue;
+    background-color: red;
+    border: 0;
+    width: auto;
+    display: grid;
+    grid-template-columns: 70% 20% 10%;
+}
+ 
+@media screen and (max-width:650px) {
+    .galeria {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+ 
+@media screen and (max-width:500px) {
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+}
+
